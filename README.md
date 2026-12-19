@@ -2,7 +2,7 @@
 
 **ALN Academy** adalah platform pembelajaran berbasis web yang ringan, gratis, dan dapat diakses tanpa perlu membuat akun. Dirancang dengan antarmuka modern yang responsif, mendukung berbagai bahasa, serta dilengkapi pelacakan progres belajar otomatis langsung di peramban pengguna.
 
-🌐 **Live Demo:** [https://username-anda.github.io/aln-academy/](https://username-anda.github.io/aln-academy/)
+🌐 **Live Demo:** [https://username-anda.github.io/aln-academy/](https://aldolienopianto.github.io/aln-academy/)
 
 ---
 
